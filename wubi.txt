@@ -1,0 +1,15 @@
+# Rime table
+#@/db_name	wubi
+#@/db_type	tabledb
+#@/rime_version	1.13.0
+#@/tick	16
+码	dcg	1
+地	f	1
+载	fa	1
+动	fcl	1
+清	ige	1
+空	pwa	2
+自	thd	1
+和	tkg	5
+程	tkgg	2
+你好	wqvb	1
