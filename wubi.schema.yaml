@@ -25,7 +25,7 @@ switches:
     # reset: 0
     states: [ 简,繁 ]
   - name: new_spelling
-    # reset: 1
+    reset: 1
     states: [ 隐,显 ]
   - name: new_hide_pinyin
     # reset: 1
@@ -41,7 +41,7 @@ switches:
     states: [ 半,全 ]
   - name: ascii_mode
     reset: 0
-    states: [ 中, 西 ]
+    states: [ 中,西 ]
   # - name: ascii_punct
   #   reset: 0
   #   states: [ 。，,．， ]
